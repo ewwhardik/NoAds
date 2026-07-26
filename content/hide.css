@@ -1,0 +1,69 @@
+/* NoAds cosmetic filters */
+
+/* Ad slots & banners */
+[id^="google_ads_iframe"],
+[id^="div-gpt-ad"],
+[id*="dfp-ad"],
+[class*="ad-banner"],
+[class*="ad-slot"],
+[class*="ad-container"]:not([class*="loader"]),
+[class*="advert"]:not(textarea):not(input),
+[class^="ad-"]:not([class*="add"]):not([class*="adapt"]):not([class*="admin"]):not([class*="adjust"]):not([class*="address"]),
+[class*=" ad-"]:not([class*="add"]):not([class*="adapt"]):not([class*="admin"]),
+[id^="ad-"]:not([id*="add"]):not([id*="admin"]),
+ins.adsbygoogle,
+.adsbygoogle,
+iframe[src*="doubleclick"],
+iframe[src*="googlesyndication"],
+iframe[id^="google_ads"],
+[data-ad-slot],
+[data-ad-client],
+[data-testid="placementContainer"],
+.sponsored-content,
+.sponsored-post,
+[aria-label="Advertisement" i],
+[aria-label="Sponsored" i] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Cookie / GDPR consent nags */
+#onetrust-banner-sdk,
+#onetrust-consent-sdk,
+.cookiebot-banner,
+#CybotCookiebotDialog,
+[class*="cookie-consent" i],
+[class*="cookie-banner" i],
+[class*="cookie-notice" i],
+[id*="cookie-consent" i],
+[id*="cookie-banner" i],
+[class*="gdpr-banner" i],
+[class*="gdpr-consent" i] {
+  display: none !important;
+}
+
+/* Social share/like widget embeds (trackers riding along with a button) */
+iframe[src*="platform.twitter.com"],
+iframe[src*="connect.facebook.net"],
+iframe[src*="widgets.pinterest.com"],
+.fb-like, .fb-share-button, .twitter-share-button {
+  display: none !important;
+}
+
+/*
+ * IMPORTANT — anti-detection note:
+ * We deliberately do NOT blanket-hide single-word bait classes like
+ * ".ad", ".ads", ".textads" the way naive blockers do — many "please
+ * disable your ad blocker" scripts plant exactly that kind of element
+ * and check whether it got display:none / zero height. content.js
+ * handles those cases individually at runtime with size-aware logic
+ * instead, so real ad slots disappear without tripping bait checks.
+ */
+
+.noads-hidden {
+  display: none !important;
+}

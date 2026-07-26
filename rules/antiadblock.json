@@ -1,0 +1,17 @@
+[
+  { "id": 1001, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["blockadblock.com"], "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 1002, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*fuckadblock*", "resourceTypes": ["script"] } },
+  { "id": 1003, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["admiral.com"], "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1004, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["getadmiral.com"], "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1005, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["sourcepoint.com"], "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1006, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["sp-prod.net"], "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1007, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["pubtech.ai"], "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 1008, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*adblock-detect*", "resourceTypes": ["script"] } },
+  { "id": 1009, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*adblockdetect*", "resourceTypes": ["script"] } },
+  { "id": 1010, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*detect-adblock*", "resourceTypes": ["script"] } },
+  { "id": 1011, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*anti-adblock*", "resourceTypes": ["script"] } },
+  { "id": 1012, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["blockthrough.com"], "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1013, "priority": 1, "action": { "type": "block" }, "condition": { "requestDomains": ["adthrive.com"], "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 1014, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*ad-blocker-detected*", "resourceTypes": ["script","xmlhttprequest","sub_frame"] } },
+  { "id": 1015, "priority": 1, "action": { "type": "block" }, "condition": { "urlFilter": "*aadetector*", "resourceTypes": ["script"] } }
+]
