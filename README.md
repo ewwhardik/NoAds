@@ -1,4 +1,4 @@
-# NoAds — Ad Blocker by Hardik
+# NoAds - Ad Blocker by Hardik
 
 GitHub: https://github.com/ewwhardik
 
